@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.log
+*.key
+*.pem
+*.pcap
+*.pcapng
+benchmark_results.json
+.venv/
+venv/
+labs/
