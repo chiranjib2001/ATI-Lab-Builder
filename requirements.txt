@@ -1,8 +1,9 @@
-streamlit==1.32.0
+streamlit>=1.40.0
 requests==2.31.0
 beautifulsoup4==4.12.3
-mistralai==0.1.8
+mistralai>=1.0.0
 python-dotenv==1.0.1
-pandas==2.2.1
+pandas>=2.3.0
+numpy>=2.1.0
 openai>=1.0.0
 docker>=7.0.0
